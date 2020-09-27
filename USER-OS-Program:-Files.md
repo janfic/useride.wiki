@@ -45,3 +45,33 @@ As you can see the FileCopyComponent and FilePasteComponent are both removed fro
 The FileDeleteSystem is not part of the Files program but is rooted in the USER Kernel itself. Refer to Kernel documentation instead.
 
 ### The FileRenameSystem
+The FileRenameSystem uses libGDX's FileHandle methods. 
+This System only uses two components and one system. However, the UI aspect of the program uses much more to accomplish the renaming. Here we will only discuss the simple version, as the UI method of renaming a file uses a whole host of systems and components from the OS to accomplish the task.
+
+Componments:
+  os:
+    FileComponent
+    FileLoadComponent ( Recommended )
+  files:
+    FileRenameComponent
+
+Systems:
+  os:
+    FileLoadSystem ( Recommended )
+  files:
+    FileRenameSystem
+
+The FileRenameComponent simply has a new name String variable `rename`. The FileRenameSystem uses the family:
+```
+all:
+  os.components.FileComponent
+  files.components.FileRenameComponent
+```
+The FileRenameSystem simply uses the FileHandle method of `moveTo(FileHandle fileHandle)` to move the file to the renamed destination
+Example:
+```
+Entity renameEntity = new Entity()
+renameEntity.add(new FileLoadRequest(fileName: "testFile.txt"))
+renameEntity.add(new FileRenameComponent(rename: "renamed.txt"))
+```
+Similarly to the Copy and Paste example above we use the USER Kernel's system of loading files to retrieve FileComponents.
