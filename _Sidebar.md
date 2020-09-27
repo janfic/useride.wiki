@@ -3,9 +3,6 @@ Navigation
 USER Programs
 * Entity-Component-Systems
 * USER Program Structure
-  * Components
-  * Systems
-  * Assets
 USER OS
 * Built-In Programs
   * Files
