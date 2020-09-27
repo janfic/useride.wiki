@@ -1,4 +1,4 @@
-Navigation:
+Navigation
 -----------
 USER Programs
 * Entity-Component-Systems
