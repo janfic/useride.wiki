@@ -8,6 +8,12 @@ Every USER Program has these requirements to be loaded by the Kernel:
 1. A Components Folder
    * The components folder holds .groovy files that contain java/groovy code that will compile into a class that implements AshleyECS's Component interface. Only .groovy files will be attempted to be compiled in this folder
 2. A Systems Folder
-   * The systems folder holds .groovy files that contain java/groovy code that will compile into a class that extends one of AshleyECS's EntitySysems class. Only .groovy files will be attempted to be compiled in this folder
+   * The systems folder holds .groovy files that contain java/groovy code that will compile into a class that extends one of AshleyECS's EntitySystem class. 
+   * Only .groovy files will be attempted to be compiled in this folder.
+   * A required BootSystem.groovy file will be required in order to start and run your program. It should add all required systems and entities to your program to get it started
 3. An Assets Folder
    * Though this folder is required it can be empty. This folder is meant for resources specific to your program
+
+USER OS Requirements:
+1. All the requirements for a USER Program met
+2. An icon.png in the assets folder to display an icon for your program in the OS interface
