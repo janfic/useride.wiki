@@ -41,4 +41,7 @@ pasteFile                          pasteFile                           pasteFile
 
 As you can see the FileCopyComponent and FilePasteComponent are both removed from the entities after the process is complete.
 
+### The FileDeleteSystem
+The FileDeleteSystem is not part of the Files program but is rooted in the USER Kernel itself. Refer to Kernel documentation instead.
+
 ### The FileRenameSystem
