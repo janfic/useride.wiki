@@ -6,7 +6,7 @@ USER Programs
 
 USER OS
 * Built-In Programs
-  * Files
+  * [Files](https://github.com/janfic/useride/wiki/USER-OS-Program:-Files)
   * Console
 * API
   * Asset Management
