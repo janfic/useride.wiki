@@ -7,7 +7,7 @@ This program has the following features:
 ## API
 Here is documentation on how to use the Files program's Systems and Components to your advantage:
 
-### The FileCopy and FilePaste Systems
+### FileCopySystem and FilePasteSystem
 The FileCopySystem uses the components FileCopyComponent and FileComponent to add files to a list of copied files.
 The FilePasteSystem uses the components FilePasteComponent and FileComponent to mark files or directories to paste the list of copied files to.
 
@@ -41,10 +41,10 @@ pasteEntity                        pasteEntity                         pasteEnti
 
 As you can see the FileCopyComponent and FilePasteComponent are both removed from the entities after the process is complete.
 
-### The FileDeleteSystem
+### FileDeleteSystem
 The FileDeleteSystem is not part of the Files program but is rooted in the USER Kernel itself. Refer to Kernel documentation instead.
 
-### The FileRenameSystem
+### FileRenameSystem
 The FileRenameSystem uses libGDX's FileHandle methods. 
 This System only uses two components and one system. However, the UI aspect of the program uses much more to accomplish the renaming. Here we will only discuss the simple version, as the UI method of renaming a file uses a whole host of systems and components from the OS to accomplish the task.
 
