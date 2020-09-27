@@ -7,5 +7,6 @@ This program has the following features:
 ## API
 Here is a comprehensive documentation on how to use the Files program's Systems and Components to your advantage:
 
-The FileCopy and FilePaste Systems
-The FileRenameSystem
+### The FileCopy and FilePaste Systems
+
+### The FileRenameSystem
