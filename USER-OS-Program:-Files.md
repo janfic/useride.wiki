@@ -88,3 +88,4 @@ Frame 0                            Frame 1                             Frame 2
 --------------------------   ->    ---------------------------    ->   -----------------------------
 testFile.txt                       testFile.txt                        renamed.txt
 ```
+This also works on directories as well
