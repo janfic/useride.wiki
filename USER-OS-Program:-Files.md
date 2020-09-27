@@ -17,24 +17,24 @@ It is recommended to use the USER Kernel's FileLoadSystem to easily get FileComp
 Example: 
 ```
 /** Frame 0 **/
-Entity copyFile = new Entity()
-copyFile.add(new FileLoadRequestComponent(fileName: "copiedFile.txt"));
-copyFile.add(new FileCopyComponent());
+Entity copyEntity = new Entity()
+copyEntity.add(new FileLoadRequestComponent(fileName: "copiedFile.txt"));
+copyEntity.add(new FileCopyComponent());
 
-Entity pasteFile = new Entity()
-pasteFile.add(new FileLoadRequestComponent(fileName: "targetDirectory"));
-pasteFile.add(new FilePasteComponent());
+Entity pasteEntity = new Entity()
+pasteEntity.add(new FileLoadRequestComponent(fileName: "targetDirectory"));
+pasteEntity.add(new FilePasteComponent());
 ```
 After this a frame of the program will pass and the update method of systems will run. Because the FileLoadSystem has not given these entities FileComponents the FilePasteSystem and FileCopySystem do not use these entities until after.
 Here is a demonstration frame by frame the `->` represents computation by systems between frames. 
 ```
 Frame 0                            Frame 1                             Frame 2
 --------------------------   ->    ---------------------------    ->   -----------------------------
-copyFile                           copyFile                            copyFile
+copyEntity                         copyEntity                          copyEntity
   FileLoadRequestComponent           FileComponent                       FileComponent
   FileCopyComponent                  FileCopyComponent
 
-pasteFile                          pasteFile                           pasteFile
+pasteEntity                        pasteEntity                         pasteEntity
   FileLoadRequestComponent           FileComponent                       FileComponent
   FilePasteComponent                 FilePasteComponent
 ```
@@ -75,3 +75,16 @@ renameEntity.add(new FileLoadRequest(fileName: "testFile.txt"))
 renameEntity.add(new FileRenameComponent(rename: "renamed.txt"))
 ```
 Similarly to the Copy and Paste example above we use the USER Kernel's system of loading files to retrieve FileComponents.
+```
+Frame 0                            Frame 1                             Frame 2
+--------------------------   ->    ---------------------------    ->   -----------------------------
+renameEntity                       renameEntity                        renameEntity
+  FileLoadRequestComponent           FileComponent                       FileComponent
+  FileREnameComponent                FileRenameComponent
+```
+This is how the directory looks per frame:
+```
+Frame 0                            Frame 1                             Frame 2
+--------------------------   ->    ---------------------------    ->   -----------------------------
+testFile.txt                       testFile.txt                        renamed.txt
+```
