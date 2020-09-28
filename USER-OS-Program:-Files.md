@@ -4,6 +4,9 @@ This program has the following features:
 2. Copy and Paste Folders and Files
 3. Delete Files
 
+Here is an overview of the USER Files architecture. 
+![USER Files Architecture ](https://github.com/janfic/useride/blob/files/documentation/files/UML%20Implementation%20Level.png)
+
 ## API
 Here is documentation on how to use the Files program's Systems and Components to your advantage:
 
