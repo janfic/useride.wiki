@@ -7,7 +7,7 @@ USER Programs
 USER OS
 * Built-In Programs
   * [Files](https://github.com/janfic/useride/wiki/USER-OS-Program:-Files)
-  * Terminal
+  * [Terminal](https://github.com/janfic/useride/wiki/USER-OS-Program:-Terminal)
 * API
   * Asset Management
   * Rendering
